@@ -10,11 +10,11 @@
 | Location | JUD. IAŞI, MUN. IAŞI, STR. PALAS, NR.7E, CLADIREA C2. UNITED BUSINESS CENTER 3. BIROU NR. 1, ET.3 |
 | Website | [https://www.taktile.com](https://www.taktile.com) |
 | Careers | [https://jobs.ashbyhq.com/taktile](https://jobs.ashbyhq.com/taktile) |
-| Last Scraped | 2026-11-29 |
+| Last Scraped | 2026-11-30 |
 
-## Current Job Listings (5)
+## Current Job Listings (6)
 
-_Generated: 2026-11-29T15:22:35.856Z_
+_Generated: 2026-11-30T18:53:08.241Z_
 
 ### Senior Backend Engineer - Developer Experience & Productivity
 
@@ -33,6 +33,13 @@ _Generated: 2026-11-29T15:22:35.856Z_
 ### Senior Backend Engineer - Team Atlas
 
 - **URL:** [https://jobs.ashbyhq.com/taktile/97cd39e0-de71-4361-a035-2250a689fb70](https://jobs.ashbyhq.com/taktile/97cd39e0-de71-4361-a035-2250a689fb70)
+- **Work Mode:** hybrid
+- **Location:** Iași
+- **Status:** scraped
+
+### Senior Backend Engineer - Team Optimize
+
+- **URL:** [https://jobs.ashbyhq.com/taktile/5e9e948d-ca97-4938-a6a2-89048139bf4a](https://jobs.ashbyhq.com/taktile/5e9e948d-ca97-4938-a6a2-89048139bf4a)
 - **Work Mode:** hybrid
 - **Location:** Iași
 - **Status:** scraped
