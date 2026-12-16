@@ -14,7 +14,7 @@
 
 ## Current Job Listings (7)
 
-_Generated: 2026-12-16T02:08:13.115Z_
+_Generated: 2026-12-16T16:57:37.838Z_
 
 ### Senior Backend Engineer - Platform (Developer Experience)
 
@@ -44,7 +44,7 @@ _Generated: 2026-12-16T02:08:13.115Z_
 - **Location:** Iași
 - **Status:** scraped
 
-### Senior Full-Stack Engineer - Core Engine
+### Senior Software Engineer - Agent Platform
 
 - **URL:** [https://jobs.ashbyhq.com/taktile/c9d47dd2-3252-4266-a581-b9d1b46e9297](https://jobs.ashbyhq.com/taktile/c9d47dd2-3252-4266-a581-b9d1b46e9297)
 - **Work Mode:** hybrid
