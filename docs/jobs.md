@@ -10,11 +10,11 @@
 | Location | Iași |
 | Website | [https://www.taktile.com](https://www.taktile.com) |
 | Careers | [https://jobs.ashbyhq.com/taktile](https://jobs.ashbyhq.com/taktile) |
-| Last Scraped | 2026-12-21 |
+| Last Scraped | 2026-12-22 |
 
 ## Current Job Listings (7)
 
-_Generated: 2026-12-21T14:47:26.525Z_
+_Generated: 2026-12-22T13:47:20.016Z_
 
 ### Senior Backend Engineer - Platform (Developer Experience)
 
