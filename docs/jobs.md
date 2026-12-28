@@ -7,14 +7,14 @@
 | CIF | 51981214 |
 | Brand | TAKTILE |
 | Status | activ |
-| Location | Iași |
+| Location | JUD. IAŞI, MUN. IAŞI, STR. PALAS, NR.7E, CLADIREA C2. UNITED BUSINESS CENTER 3. BIROU NR. 1, ET.3 |
 | Website | [https://www.taktile.com](https://www.taktile.com) |
 | Careers | [https://jobs.ashbyhq.com/taktile](https://jobs.ashbyhq.com/taktile) |
-| Last Scraped | 2026-12-27 |
+| Last Scraped | 2026-12-28 |
 
 ## Current Job Listings (7)
 
-_Generated: 2026-12-27T12:57:08.101Z_
+_Generated: 2026-12-28T16:04:27.444Z_
 
 ### Senior Backend Engineer - Platform (Developer Experience)
 
